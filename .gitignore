@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AutoML experiment outputs
+automl-tool/mlruns/
+automl-tool/experiments/*
+!automl-tool/experiments/.gitkeep

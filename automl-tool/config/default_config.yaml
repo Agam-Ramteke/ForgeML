@@ -1,0 +1,10 @@
+task: classification
+test_size: 0.2
+n_trials: 50
+cv_folds: 5
+vote_threshold: 2
+feature_strategies: [kbest, rfecv, shap]
+models: [RandomForest, XGBoost, LightGBM, CatBoost, LogisticRegression, ExtraTrees]
+metric: roc_auc
+experiment_name: AutoML_Experiment
+random_state: 42
